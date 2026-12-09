@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/samairakaur412/DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [1929-concatenation-of-array](https://github.com/samairakaur412/DSA-Practice/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -16,9 +17,14 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/samairakaur412/DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/samairakaur412/DSA-Practice/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/samairakaur412/DSA-Practice/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/samairakaur412/DSA-Practice/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

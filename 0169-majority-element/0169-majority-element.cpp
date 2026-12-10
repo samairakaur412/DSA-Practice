@@ -1,0 +1,21 @@
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) {
+      int i;
+      int count=1;
+      int n=nums.size();
+      sort(nums.begin(),nums.end());
+      for(i=0;i<n-1;i++){
+        if(nums[i]==nums[i+1]){
+            count++;
+        }
+        if(count>n/2){
+            return nums[i];
+        }
+        if(nums[i]!=nums[i+1]){
+            count=1;
+        }
+      }  
+      return nums[0];
+    }
+};

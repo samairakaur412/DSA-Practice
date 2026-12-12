@@ -7,6 +7,7 @@
 | [0014-longest-common-prefix](https://github.com/samairakaur412/DSA-Practice/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/samairakaur412/DSA-Practice/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/samairakaur412/DSA-Practice/tree/master/0169-majority-element) |
+| [0705-design-hashset](https://github.com/samairakaur412/DSA-Practice/tree/master/0705-design-hashset) |
 | [1929-concatenation-of-array](https://github.com/samairakaur412/DSA-Practice/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -17,6 +18,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/samairakaur412/DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/samairakaur412/DSA-Practice/tree/master/0242-valid-anagram) |
+| [0705-design-hashset](https://github.com/samairakaur412/DSA-Practice/tree/master/0705-design-hashset) |
 ## String
 |  |
 | ------- |
@@ -47,4 +49,16 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/samairakaur412/DSA-Practice/tree/master/0169-majority-element) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/samairakaur412/DSA-Practice/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/samairakaur412/DSA-Practice/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/samairakaur412/DSA-Practice/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
